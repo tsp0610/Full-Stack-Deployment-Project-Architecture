@@ -1,0 +1,17 @@
+{
+  "name": "ecommerce-capstone",
+  "version": "1.0.0",
+  "description": "E-Commerce Product Catalog Capstone Project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "clean-css": "^5.3.3",
+    "terser": "^5.31.0"
+  }
+}

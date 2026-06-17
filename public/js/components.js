@@ -3,7 +3,7 @@
 const Components = {
     Navbar: () => `
         <nav class="navbar">
-            <div class="nav-brand" data-link="/">NovaTech</div>
+            <div class="nav-brand" data-link="/">Shashank Ecommerce</div>
             <div class="nav-links">
                 <a href="/" data-link>Catalog</a>
                 <a href="/cart" data-link class="cart-link">
